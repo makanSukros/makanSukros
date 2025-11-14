@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👨‍💻 About Me
 
-<!--
-**makanSukros/makanSukros** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi! I'm **Prayogi**, a software engineer with more than **12 years of experience** in the world of programming.  
+Selama perjalanan karier saya, saya telah menangani berbagai macam proyek — mulai dari aplikasi mobile, backend services berskala besar, hingga sistem automasi. Beberapa proyek yang pernah saya kerjakan dapat dilihat melalui profil LinkedIn saya:
 
-Here are some ideas to get you started:
+🔗 **LinkedIn:** [https://www.linkedin.com/in/prayogildln/](https://www.linkedin.com/in/prayogildln/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Tech Stack & Programming Languages
+
+Berikut bahasa pemrograman yang saya kuasai:
+
+- **PHP**
+- **TypeScript**
+- **ESM (ECMAScript Modules)**
+- **Golang**
+- **Swift**
+- **Kotlin**
+- **Objective-C**
+- **Java (Spring Boot)**
+
+---
+
+## 🚀 What I Do
+
+- Backend development & API architecture  
+- Mobile development (iOS & Android)
+- High-performance system optimization  
+- Integrations & automation  
+- Cloud infrastructure deployment  
+- Security & scalable engineering practices  
+
+---
+
+## 📫 Contact
+
+Jika ingin berdiskusi atau berkolaborasi, feel free to reach out via LinkedIn!
+
+---
+
+Terima kasih sudah mampir ke profil saya! 🙌
